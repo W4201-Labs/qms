@@ -4,7 +4,7 @@
 // in via `ruleFunctionName`. Deliberately starts almost empty — data rules
 // cover ~90%. Nothing here references any standard.
 
-import type { RuleFunction } from "../../types.js";
+import type { RuleFunction } from "../../types";
 
 const registry = new Map<string, RuleFunction>();
 

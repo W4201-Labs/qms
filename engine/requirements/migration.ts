@@ -3,7 +3,7 @@
 // match by clause number, surface added/removed/retitled. Historical mappings
 // are never overwritten by the engine — this only *suggests*. Pure, agnostic.
 
-import type { RequirementNode } from "../types.js";
+import type { RequirementNode } from "../types";
 
 export interface MigrationEntry {
   kind: "unchanged" | "retitled" | "added" | "removed";

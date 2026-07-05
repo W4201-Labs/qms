@@ -7,7 +7,7 @@ import type {
   ControlEvaluationSummary,
   Criticality,
   WorkflowTransition,
-} from "../types.js";
+} from "../types";
 
 const CRITICALITY_RANK: Record<Criticality, number> = {
   low: 1,

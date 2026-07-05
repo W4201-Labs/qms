@@ -3,7 +3,7 @@
 // enforced upstream in convex/lib/auth.ts — this layer decides, WITHIN one org,
 // whether a subject may see/act on an object. No standard literals.
 
-import type { AccessSubject, AccessObject } from "../types.js";
+import type { AccessSubject, AccessObject } from "../types";
 
 export type AccessAction = "view" | "edit" | "approve";
 

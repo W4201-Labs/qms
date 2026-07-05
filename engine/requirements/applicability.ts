@@ -8,7 +8,7 @@ import type {
   ApplicabilityRecord,
   ApplicabilityDecision,
   ResolveScope,
-} from "../types.js";
+} from "../types";
 
 export interface ResolvedApplicability {
   decision: ApplicabilityDecision;

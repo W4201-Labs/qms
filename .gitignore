@@ -3,6 +3,9 @@ dist/
 coverage/
 .next/
 .convex/
+convex/_generated/
+next-env.d.ts
+tsconfig.tsbuildinfo
 *.log
 .env
 .env.local

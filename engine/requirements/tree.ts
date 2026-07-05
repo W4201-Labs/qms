@@ -3,7 +3,7 @@
 // standard-specific literals. Builds a parent-pointer flat list into a tree and
 // computes section rollups.
 
-import type { RequirementNode, RequirementTreeNode } from "../types.js";
+import type { RequirementNode, RequirementTreeNode } from "../types";
 
 /**
  * Build a nested tree from flat requirement rows. Roots are nodes whose

@@ -2,29 +2,29 @@
 // Public surface of the pure, standard-agnostic QMS engine.
 // Nothing here (or anywhere under engine/) references a specific standard.
 
-export * from "./types.js";
-export { evaluateRule, readPath } from "./controls/ruleInterpreter.js";
-export { evaluateControl } from "./controls/evaluateControl.js";
+export * from "./types";
+export { evaluateRule, readPath } from "./controls/ruleInterpreter";
+export { evaluateControl } from "./controls/evaluateControl";
 export {
   registerRuleFunction,
   getRuleFunction,
   hasRuleFunction,
-} from "./controls/ruleFunctions/index.js";
-export { applyTransition, findTransition } from "./cycles/workflow.js";
-export { checkClosure } from "./cycles/closureGuards.js";
-export { evaluateCycle } from "./cycles/evaluateCycle.js";
+} from "./controls/ruleFunctions/index";
+export { applyTransition, findTransition } from "./cycles/workflow";
+export { checkClosure } from "./cycles/closureGuards";
+export { evaluateCycle } from "./cycles/evaluateCycle";
 export {
   transitionDocument,
   canTransition,
   isImmutableStatus,
-} from "./documents/lifecycle.js";
-export { buildTree, flattenTree, subtreeSize, rollup } from "./requirements/tree.js";
+} from "./documents/lifecycle";
+export { buildTree, flattenTree, subtreeSize, rollup } from "./requirements/tree";
 export {
   resolveApplicability,
   isDecisionComplete,
-} from "./requirements/applicability.js";
-export { diffPacks } from "./requirements/migration.js";
-export { coverageStatus } from "./readiness/coverageStatus.js";
-export { computeReadiness } from "./readiness/readinessEngine.js";
-export { resolveAccess } from "./visibility/resolveAccess.js";
-export { validateFormData } from "./forms/validateFormData.js";
+} from "./requirements/applicability";
+export { diffPacks } from "./requirements/migration";
+export { coverageStatus } from "./readiness/coverageStatus";
+export { computeReadiness } from "./readiness/readinessEngine";
+export { resolveAccess } from "./visibility/resolveAccess";
+export { validateFormData } from "./forms/validateFormData";

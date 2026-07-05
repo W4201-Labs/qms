@@ -4,7 +4,7 @@
 // standard name. Approver roles stay configurable (in convex/org
 // settings), not here. Segregation of duties (preparer != approver) enforced.
 
-import type { DocStatus, DocVersionActors } from "../types.js";
+import type { DocStatus, DocVersionActors } from "../types";
 
 /** Allowed forward/back transitions. Keys are `from`, values are valid `to`. */
 const TRANSITIONS: Record<DocStatus, DocStatus[]> = {

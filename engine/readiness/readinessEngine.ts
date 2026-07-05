@@ -8,7 +8,7 @@ import type {
   CoverageStatus,
   ReadinessLevel,
   ReadinessSummary,
-} from "../types.js";
+} from "../types";
 
 const EMPTY_COUNTS = (): Record<CoverageStatus, number> => ({
   covered: 0,

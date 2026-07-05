@@ -4,7 +4,7 @@
 // (effective where required) and backed by non-stale evidence when recurrence
 // is expected. Pure and standard-agnostic.
 
-import type { CoverageInput, CoverageStatus, DocLinkType } from "../types.js";
+import type { CoverageInput, CoverageStatus, DocLinkType } from "../types";
 
 const FULL_COVER: DocLinkType[] = ["covers", "replaces", "justifies_na"];
 const PARTIAL_COVER: DocLinkType[] = ["partially_covers", "supports"];

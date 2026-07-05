@@ -9,9 +9,9 @@ import type {
   EvaluationInput,
   EvaluationOutcome,
   EvalResult,
-} from "../types.js";
-import { evaluateRule } from "./ruleInterpreter.js";
-import { getRuleFunction } from "./ruleFunctions/index.js";
+} from "../types";
+import { evaluateRule } from "./ruleInterpreter";
+import { getRuleFunction } from "./ruleFunctions/index";
 
 /** Map a failing control to blocker vs warning based on its own config. */
 function failLevel(control: ControlDef): EvalResult {

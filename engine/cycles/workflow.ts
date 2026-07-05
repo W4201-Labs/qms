@@ -7,7 +7,7 @@ import type {
   WorkflowConfig,
   TransitionRequest,
   TransitionResult,
-} from "../types.js";
+} from "../types";
 
 export function applyTransition(
   workflow: WorkflowConfig,

@@ -2,7 +2,7 @@
 // Aggregate all control evaluations in a cycle into a compliance summary (§8).
 // "Compliance = evaluate all controls" — no standard-specific function.
 
-import type { ControlEvaluationSummary, EvalResult } from "../types.js";
+import type { ControlEvaluationSummary, EvalResult } from "../types";
 
 export interface CycleSummary {
   counts: Record<EvalResult, number>;

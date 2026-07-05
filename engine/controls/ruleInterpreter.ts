@@ -3,7 +3,7 @@
 // No framework, no standard literals. Deterministic. Never throws for normal
 // business data — malformed rules resolve to `false`.
 
-import type { Rule, RuleCondition, RuleOperator } from "../types.js";
+import type { Rule, RuleCondition, RuleOperator } from "../types";
 
 /** Read a dot-path (e.g. "version.status") out of a nested object. */
 export function readPath(context: unknown, path: string): unknown {

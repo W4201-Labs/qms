@@ -8,7 +8,7 @@ import type {
   FormFieldDef,
   FormValidationError,
   FormValidationResult,
-} from "../types.js";
+} from "../types";
 
 function isBlank(value: unknown): boolean {
   return value == null || (typeof value === "string" && value.trim() === "");
